@@ -1,0 +1,15 @@
+# Ignora i file temporanei dei notebook e del sistema operativo
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# 1. Ignora la cartella specifica contenente i dati grezzi
+/data/
+
+# 2. Ignora tutti i file .txt e .csv (spesso sono i dati grezzi)
+*.txt
+*.csv
+
+# Ignora i file di output generati da Python
+*.pkl
+*.model
