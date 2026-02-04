@@ -1,15 +1,24 @@
-# Ignora i file temporanei dei notebook e del sistema operativo
+# --- AMBIENTE VIRTUALE (Fondamentale!) ---
+.venv/
+venv/
+env/
+bin/
+lib/
+include/
+
+# --- NOTEBOOK E PYTHON ---
 .ipynb_checkpoints/
 __pycache__/
-.DS_Store
+*.py[cod]
+*$py.class
 
-# 1. Ignora la cartella specifica contenente i dati grezzi
+# --- DATI E MODELLI (Corretto come hai fatto tu) ---
 /data/
-
-# 2. Ignora tutti i file .txt e .csv (spesso sono i dati grezzi)
 *.txt
 *.csv
-
-# Ignora i file di output generati da Python
 *.pkl
 *.model
+
+# --- SISTEMA OPERATIVO ---
+.DS_Store
+Thumbs.db
